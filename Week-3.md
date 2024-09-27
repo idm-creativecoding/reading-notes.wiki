@@ -23,6 +23,6 @@ The last step of the random generator is the pen falling on top of a board with 
 
 <img width="466" alt="image" src="https://github.com/user-attachments/assets/ac6e1040-090a-4565-aa9c-ecd95d2ee5ae">
 
-And here is the entire process in full:
+And here is the entire process in full:  
 <img width="467" alt="image" src="https://github.com/user-attachments/assets/8d2851ca-8366-41ad-9a4d-57416ced1291">
 
