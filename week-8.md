@@ -1,8 +1,10 @@
 ## Eyeo 2019 - Catherine D'Ignazio
-_**'How to put data in the service of justice'  **_
+_**'How to put data in the service of justice'**_  
+  
 If you are a person with any element of marginalization, the friction you feel from interacting with a world not completely design for you is rather unavoidable. We notice these almost absurd innovations that ignore, mythologize, or even disrespect our very existence and this work is often legitimized through limited and normative data. In this talk, Catherine D'Ignazio introducing feminist values into the way that we record and use data in order to not only implement ethical uses of data but actually challenge hegemonic power structures that define it and move towards liberation. While it can be helpful to use data in ways that are more transparent, legible, and accessible, its also vital that we move past that and examine how we can think differently about data. People often think about data as this objective truth teller but they don't realize that the paradigms that data are built on are exist in an oppressive and unjust world.
 
 
 ## On Rational, Scientific, Objective Viewpoints from Mythical, Imaginary, Impossible Standpoints
 **_'Data visualization has even been named as “the unempathetic art” by designer Mushon Zer-Aviv because of its emphatic rejection of emotion.'_**  
+  
 One of my gripes with the way that people talk about data visualization is that its often seen as objective and apolitical. Nothing, especially in design, is apolitical. This writing discusses the principles of feminist data visualization from _embracing embodiment_ to _embracing multiple positionalities_, noting that not only is data not apolitical but it can and should be used to depict, describe, and feel the human experience. It's not possible to decouple data and the realities of affect and expression. By ignoring that very human element, we lose access to what experiences the data is actually depicting. My first thought when reading this was the amount of invisible or erased data there it. There are tons of records that have been lost, never recorded, or recorded in less quantitative/qualitative ways. Much of this experiential data belongs to people most marginalized which begs the question: how can we gather insights from data that doesn't exist?
